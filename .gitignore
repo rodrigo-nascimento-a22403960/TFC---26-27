@@ -1,0 +1,6 @@
+   .venv/
+   *.edf
+   *.seizures
+   __pycache__/
+   .ipynb_checkpoints/
+   ~$*

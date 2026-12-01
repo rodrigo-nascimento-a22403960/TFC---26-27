@@ -1,0 +1,18 @@
+tentativa,data_hora,ficheiro,janela_inicio_s,crise_real_ini,crise_real_fim,palpite_ini,palpite_fim,iou,resultado,figura
+1,2026-10-26T21:21:41,chb01_21.edf,273.2,53.8,146.8,60,145,0.914,acerto,figuras/tentativa_001.png
+2,2026-10-26T21:23:14,chb01_40.edf,2049.0,,,,,,correto (sem crise),figuras/tentativa_002.png
+3,2026-10-26T21:24:26,chb01_04.edf,1427.2,39.8,66.8,30,100,0.386,acerto parcial,figuras/tentativa_003.png
+4,2026-10-26T21:29:12,chb01_09.edf,2699.5,,,190,210,,falso alarme,figuras/tentativa_004.png
+5,2026-10-26T21:29:55,chb01_20.edf,1131.3,,,,,,correto (sem crise),figuras/tentativa_005.png
+6,2026-10-26T21:35:28,chb01_04.edf,1358.1,108.9,135.9,100,150,0.54,acerto,figuras/tentativa_006.png
+7,2026-10-26T21:46:49,chb01_21.edf,236.5,90.5,183.5,100,180,0.86,acerto,figuras/tentativa_007.png
+8,2026-10-27T08:16:58,chb01_18.edf,1651.0,69.0,159.0,70,160,0.978,acerto,figuras/tentativa_008.png
+9,2026-10-27T08:21:15,chb01_16.edf,864.2,150.8,201.8,145,200,0.866,acerto,figuras/tentativa_009.png
+10,2026-10-27T08:25:51,chb01_01.edf,1620.4,,,,,,correto (sem crise),figuras/tentativa_010.png
+11,2026-10-27T08:26:44,chb01_15.edf,1695.3,36.7,76.7,39,87,0.748,acerto,figuras/tentativa_011.png
+12,2026-10-27T08:27:41,chb01_03.edf,2905.6,90.4,130.4,90,140,0.8,acerto,figuras/tentativa_012.png
+13,2026-10-27T08:29:21,chb01_04.edf,1430.7,36.3,63.3,30,70,0.675,acerto,figuras/tentativa_013.png
+14,2026-10-27T08:29:48,chb01_08.edf,491.0,,,,,,correto (sem crise),figuras/tentativa_014.png
+15,2026-10-27T08:30:40,chb01_21.edf,213.4,113.6,206.6,120,205,0.914,acerto,figuras/tentativa_015.png
+16,2026-10-27T18:20:56,chb01_34.edf,1974.7,,,,,,correto (sem crise),figuras/tentativa_016.png
+17,2026-10-27T18:21:39,chb01_26.edf,1759.1,102.9,203.9,110,200,0.891,acerto,figuras/tentativa_017.png

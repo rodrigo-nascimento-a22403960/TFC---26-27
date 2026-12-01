@@ -4,3 +4,15 @@
 __pycache__/
 .ipynb_checkpoints/
 ~$*
+
+# resultados que se recalculam ao correr os notebooks
+notebooks/dados/
+*.npz
+
+# cópias dos rascunhos enviados pelo Claude
+Claude outputs/
+
+# imagens geradas pelos notebooks (não vão para o Git)
+notebooks/figuras/
+exercicios/figuras/
+desktop.ini

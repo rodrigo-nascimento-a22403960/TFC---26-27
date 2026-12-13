@@ -6,7 +6,7 @@
 - Primeiro gráfico EEG do `chb01_03.edf` com a crise assinalada.
 - Repositório criado no GitHub, `.gitignore` corrigido (sem .edf nem .venv) e primeiro push.
 - Repositório reorganizado em `notebooks/`, `exercicios/` e `docs/`; README escrito.
-- Criada a página de gestão do projeto no Notion (atividades, timeline e requisitos): https://app.notion.com/p/40553d77437881dc9082db0640dc2735
+- Criada a página de gestão do projeto no Notion (atividades, timeline e requisitos): https://poised-flier-3f8.notion.site/TFC-Epilepsia-CHB-MIT-40553d77437881dc9082db0640dc2735
 - Criado o exercício `exercicios/marcar_crises.ipynb` (marcar crises à mão e comparar com a realidade).
 
 - Exercício de marcar crises à mão, 17 tentativas (26–27/10/2026, `exercicios/resultados.csv`): 11 janelas com crise e 6 sem crise. Resultado: 10 acertos (IoU ≥ 0,5), 1 acerto parcial, nenhuma crise falhada, 5 respostas certas sem crise e 1 falso alarme (chb01_09). IoU médio nas janelas com crise: 0,78 (0,68 no primeiro dia e 0,84 no segundo). Os ficheiros chb01_04 e chb01_21 saíram 3 vezes cada, por isso parte do acerto pode dever-se a memória do ficheiro.

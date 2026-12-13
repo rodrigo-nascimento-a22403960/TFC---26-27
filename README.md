@@ -49,7 +49,7 @@ Os notebooks começam no 04: os 01 a 03 (primeiras análises, só com o chb01, o
 porque os 04 a 08 os substituem com os 24 pacientes.
 
 ## Gestão do projeto
-Registo de atividades, cronograma (timeline) e requisitos no Notion: https://app.notion.com/p/40553d77437881dc9082db0640dc2735
+Registo de atividades, cronograma (timeline) e requisitos no Notion: https://poised-flier-3f8.notion.site/TFC-Epilepsia-CHB-MIT-40553d77437881dc9082db0640dc2735
 
 ## Instalação
 Requer Python 3.12 (o 3.14 ainda não tem TensorFlow).

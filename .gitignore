@@ -16,3 +16,6 @@ Claude outputs/
 notebooks/figuras/
 exercicios/figuras/
 desktop.ini
+
+# PDFs soltos na pasta principal (relatório; não vai para o Git)
+/*.pdf

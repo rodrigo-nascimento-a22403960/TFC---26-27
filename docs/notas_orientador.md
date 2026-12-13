@@ -1,5 +1,7 @@
 # Notas para o orientador (atualizado a 16/11/2026)
 
+> Notas de novembro, anteriores ao método final de escolha dos canais (secção 5.5 do relatório e notebook `08_selecao_canais.ipynb`).
+
 ## Dados usados
 - CHB-MIT, os 24 pacientes. Por paciente: todos os ficheiros com crise e 7 ficheiros sem crise.
   No total 286 ficheiros, 425 horas e 180 das 198 crises do dataset.
@@ -37,7 +39,7 @@
 
 ## 3. Previsão: alguma métrica muda antes da crise? (notebook 06)
 - Pré-ictal = 10 min antes do início; normal = ficheiros sem crise; 23 pacientes, 123 crises com registo suficiente antes.
-- Nenhuma métrica separa o pré-ictal do normal: o melhor AUC mediano é 0,59 (fração beta), contra 0,99 na deteção.
+- Nenhuma métrica separa o pré-ictal do normal: a melhor AUROC mediana é 0,59 (fração beta), contra 0,99 na deteção.
 - No teste por crise, no máximo 17 % das crises ficam fora do normal (esperado por acaso: 10 %),
   o que não resiste à correção por se terem testado 21 métricas.
 - Há uma tendência fraca: as métricas de frequência alta (fração beta, cruzamentos por zero, frequência-limite) estão ligeiramente
@@ -53,7 +55,6 @@
 - "Blueprints" = padrão de ligações entre regiões do cérebro que caracteriza a crise (as potências da covariância tentam captá-lo).
 - A covariância da tese é calculada só nos 4 a 6 canais escolhidos pela MI; a nossa usou 21.
 - A tese é de deteção; não analisa o período pré-ictal.
-- Não diz como foi feita a divisão treino/validação/teste (70/20/10) com janelas sobrepostas a 75 %.
 
 ## Limitações
 - Os canais são escolhidos e as métricas avaliadas nos mesmos dados (não há conjunto de teste separado).

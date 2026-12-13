@@ -33,7 +33,7 @@ TFC/
 │   └── dados/                        resultados em CSV (não vão para o Git; recalculam-se)
 ├── exercicios/                   exercício de marcar crises à mão e comparar com a realidade
 │   ├── marcar_crises.ipynb
-│   ├── figuras/                  gráficos gerados, um por tentativa (não vão para o Git)
+│   ├── figuras/                  gráficos das 17 tentativas
 │   └── resultados.csv            registo das tentativas
 ├── docs/
 │   ├── progresso.md              registo semanal de progresso
@@ -41,7 +41,7 @@ TFC/
 │   ├── Método de escolha dos canais por paciente.pdf
 │   ├── Potência teta o que é e como se calcula.docx
 │   └── reunioes/                 atas das reuniões com o orientador
-├── chb01/ ... chb24/             dados (só os ficheiros -summary.txt estão no Git)
+├── chbmit/ chb01/ ... chb24/     dados do CHB-MIT (não vão para o Git; descarregar do PhysioNet)
 ├── requirements.txt
 └── .gitignore
 ```
@@ -61,7 +61,7 @@ pip install -r requirements.txt
 
 ## Dados
 Os ficheiros `.edf` **não** estão no repositório (são grandes). Descarregar os pacientes de
-https://physionet.org/content/chbmit/1.0.0/ e colocar cada um na sua pasta (`chb01/` a `chb24/`).
+https://physionet.org/content/chbmit/1.0.0/ e colocar cada um na sua pasta, dentro de `chbmit/` (`chbmit/chb01/` a `chbmit/chb24/`).
 
 ## Como correr
 Abrir os notebooks no VS Code, escolher o kernel `.venv` e executar as células por ordem.

@@ -13,7 +13,7 @@ import time
 import numpy as np
 import pandas as pd
 
-RAIZ = ".."                    # pasta TFC, onde estão chb01, chb02, ...
+RAIZ = "../chbmit"            # pasta com os dados do CHB-MIT (chb01, chb02, ...)
 DADOS = "dados"                # onde ficam os CSV de resultados
 INTERVALO = 20                 # segundos de cada intervalo
 N_SEM_CRISE = 7                # ficheiros sem crise a juntar aos que têm crise (por paciente)

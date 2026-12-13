@@ -14,8 +14,10 @@ Claude outputs/
 
 # imagens geradas pelos notebooks (não vão para o Git)
 notebooks/figuras/
-exercicios/figuras/
 desktop.ini
 
 # PDFs soltos na pasta principal (relatório; não vai para o Git)
 /*.pdf
+
+# dados do CHB-MIT (descarregar do PhysioNet; não vão para o Git)
+chbmit/

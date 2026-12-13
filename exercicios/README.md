@@ -17,4 +17,4 @@ Objetivo: treinar o olho para reconhecer crises epiléticas em EEG antes de as a
 - falso alarme: não havia crise e marcaste uma
 - correto (sem crise): não havia e não marcaste
 
-Os dados vêm da pasta `../chb01` e as crises do `chb01-summary.txt`.
+Os dados vêm da pasta `../chbmit/chb01` e as crises do `chb01-summary.txt`.
